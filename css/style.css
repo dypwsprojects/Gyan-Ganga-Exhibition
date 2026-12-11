@@ -271,10 +271,15 @@ p a{
 	padding:0;
 }
 .body div.article div.connect a#facebook{
-	background:url(../images/icons.gif) no-repeat 0 -80px;
-	width:30px;
-	height:31px;
-	margin:0 0 0 40px;
+	
+    display: inline-block;
+    background: url(../images/faceboo.png) no-repeat center; 
+    background-size: contain;
+    width: 35px;
+    height: 35px;
+    margin: 0 0 0 40px;
+    text-indent: -9990px; 
+    overflow: hidden;
 }
 .body div.article div.connect a#instagram {
     display: inline-block;
